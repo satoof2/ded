@@ -11,12 +11,12 @@ dotenv.config();
 const app = express();
 app.use(express.json());
 // 開発用にフロントエンドのポートからのCORSを許可
-app.use(cors({ origin: 'http://localhost:5174', credentials: true }));
+app.use(cors({ origin: 'http://localhost:5189', credentials: true }));
 
 const MONGO_URI = process.env.MONGO_URI || 'mongodb://localhost:27017/passkey_db';
 const RP_NAME = 'Passkey Sample App';
 const RP_ID = 'localhost';
-const origin = `http://${RP_ID}:5174`;
+const origin = `http://${RP_ID}:5189`;
 
 mongoose.connect(MONGO_URI).then(() => console.log('MongoDB connected')).catch(console.error);
 

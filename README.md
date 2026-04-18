@@ -27,4 +27,4 @@
    npm install
    npm run dev
    ```
-3. 表示されたURL（通常は `http://localhost:5174`）をブラウザで開きます。
+3. 表示されたURL（通常は `http://localhost:5189`）をブラウザで開きます。
